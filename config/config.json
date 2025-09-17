@@ -7,11 +7,17 @@
     "dialect": "mysql"
   },
   "test": {
-    "username": "root",
+    "username": "admin",
     "password": null,
     "database": "gymtech_api",
-    "host": "127.0.0.1",
-    "dialect": "mysql"
+    "host": "dpg-d35gaal6ubrc73ct7ong-a",
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
   },
   "production": {
     "username": "root",
