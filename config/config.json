@@ -8,7 +8,7 @@
   },
   "test": {
     "username": "admin",
-    "password": null,
+    "password": "tixTkLfEbopQQhl5qhPSZoUfQotho8Ck",
     "database": "gymtech_api",
     "host": "dpg-d35gaal6ubrc73ct7ong-a",
     "dialect": "postgres",
